@@ -1,0 +1,1 @@
+Temporary CI trigger for a debug APK build. No application source files were changed. Base commit: cd8556998cf797a07120f792412e50e378be1de6.
